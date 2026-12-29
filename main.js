@@ -647,7 +647,7 @@ function guessTrack(name, artistTag) {
 // Asks lrclib. Returns the json, or null when it says "not found". Throws if it can't be reached.
 async function lrclib(pathAndQuery) {
   const res = await fetch(LRCLIB + pathAndQuery, {
-    headers: { 'User-Agent': 'LYRIQ/1.1.0 (desktop music player)' },
+    headers: { 'User-Agent': 'LYRIQ/1.2.0 (desktop music player)' },
     signal: AbortSignal.timeout(10000),
   });
   if (res.status === 404) return null;
