@@ -32,14 +32,6 @@ npm install
 npm start
 ```
 
-Album art from your files' tags needs the `music-metadata` package (version 7). If it isn't installed by `npm install`, run:
-
-```bash
-npm install music-metadata@7
-```
-
-Without it, the app still works, but embedded album art is skipped.
-
 ### Download feature
 
 The song downloader uses yt-dlp and ffmpeg. These tools aren't included in this repository. Put these files in a `bin` folder next to `main.js`:
