@@ -1,0 +1,42 @@
+{
+  "name": "lyriq",
+  "version": "1.2.0",
+  "description": "LYRIQ music player with lyrics",
+  "author": "Hasi",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.hasi.lyriq",
+    "productName": "LYRIQ",
+    "win": {
+      "target": "nsis",
+      "icon": "lyriq_256x256.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "files": [
+      "**/*",
+      "!bin/**",
+      "!screenshots/**"
+    ],
+    "extraResources": [
+      {
+        "from": "bin",
+        "to": "bin"
+      }
+    ]
+  },
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.5.1",
+    "music-metadata": "^7.14.0"
+  },
+  "devDependencies": {
+    "electron": "^45.3.1",
+    "electron-builder": "^26.18.0"
+  }
+}
